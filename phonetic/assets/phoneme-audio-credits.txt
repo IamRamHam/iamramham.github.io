@@ -1,0 +1,289 @@
+Phonetic　発音記号の単音録音  /  Credits for the individual sounds
+
+この一覧は sound-*.wav の40件に対応します。各欄の原典・許諾を参照してください。
+各ファイルは人による発音の録音です。音素の一般的な音色を示す国際音声記号の実演と、米語の語に含まれる音の抜粋を収録しています。
+編集は該当部分の切り出し、24 kHz・16 bit・モノラル PCM WAV への変換、音量調整、前後数 ms のフェード、短い無音の付加です。音の高さや速度は変更していません。
+以下の区間は原録音の開始からの秒数です。CC BY-SA 3.0 の録音から作った各WAVファイルは同じ CC BY-SA 3.0 で提供します。
+Public domain は権利者が著作権を放棄して公開した作品です。原典に権利者本人の宣言、下記URLにパブリックドメイン・マークの説明があります。
+語中・語頭の破裂音は短い音です。/p t k/ では、破裂とその直後の英語特有の気息を含めています。
+Wikimedia Commons の録音は各作品ページの題名と名義で示します。一部は同じ原録音の複製を音源として使い、原典のSHA-1と照合しました。
+
+01. /æ/　sound-ae.wav
+　原録音　Near-open front unrounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.025–0.545 秒　国際音声記号の単母音の実演。
+
+02. /ɑ/　sound-aa.wav
+　原録音　Open back unrounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.009–0.535 秒　国際音声記号の単母音の実演。
+
+03. /ɔ/　sound-ao.wav
+　原録音　Open-mid back rounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Open-mid_back_rounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.015–0.520 秒　国際音声記号の単母音の実演。
+
+04. /ə/　sound-ax.wav
+　原録音　Mid-central vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Mid-central_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.092–0.425 秒　弱母音の音色を比べるため、単独で発音された [ə] の一部を抜粋。
+
+05. /ʌ/　sound-ah.wav
+　原録音　Open-mid back unrounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Open-mid_back_unrounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.019–0.504 秒　国際音声記号の [ʌ] の実演。米語の強勢のある STRUT 母音は、話者によってより中央寄りになる。
+
+06. /ɝ/　sound-er.wav
+　原録音　En-us-er.ogg
+　録音者　Dvortygirl
+　原典　https://commons.wikimedia.org/wiki/File:En-us-er.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.089–0.443 秒　米語の間投詞 er に現れる R 音性の母音 [ɝ]。
+
+07. /ɪ/　sound-ih.wav
+　原録音　Near-close near-front unrounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Near-close_near-front_unrounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.010–0.525 秒　国際音声記号の単母音の実演。
+
+08. /i/　sound-iy.wav
+　原録音　Close front unrounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.008–0.544 秒　国際音声記号の単母音の実演。
+
+09. /ʊ/　sound-uh.wav
+　原録音　Near-close near-back rounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Near-close_near-back_rounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.009–0.555 秒　国際音声記号の単母音の実演。
+
+10. /u/　sound-uw.wav
+　原録音　Close back rounded vowel.ogg
+　録音者　Denelson83
+　原典　https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.012–0.615 秒　国際音声記号の単母音の実演。
+
+11. /ɛ/　sound-eh.wav
+　原録音　Open-mid front unrounded vowel.ogg
+　録音者　Denelson83（2005-07-20 07:00 UTC 公開版）
+　原典　https://commons.wikimedia.org/wiki/File:Open-mid_front_unrounded_vowel.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.021–0.615 秒　国際音声記号の単母音の実演。
+
+12. /aɪ/　sound-ay.wav
+　原録音　En-us-eye.ogg
+　録音者　Muke Tever
+　原典　https://commons.wikimedia.org/wiki/File:En-us-eye.ogg
+　許諾　Public domain　https://creativecommons.org/publicdomain/mark/1.0/
+　抜粋　0.177–0.686 秒　米語 eye の一音節 [aɪ] 全体。
+
+13. /aʊ/　sound-aw.wav
+　原録音　En-us-ow.ogg
+　録音者　Dvortygirl
+　原典　https://commons.wikimedia.org/wiki/File:En-us-ow.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.009–0.351 秒　米語 ow の一音節 [aʊ] 全体。
+
+14. /eɪ/　sound-ey.wav
+　原録音　En-us-A.ogg
+　録音者　Muke Tever
+　原典　https://commons.wikimedia.org/wiki/File:En-us-A.ogg
+　許諾　Public domain　https://creativecommons.org/publicdomain/mark/1.0/
+　抜粋　0.193–0.640 秒　米語の文字 A の名称に含まれる唯一の音節 [eɪ] 全体。
+
+15. /ɔɪ/　sound-oy.wav
+　原録音　En-us-boy.ogg
+　録音者　Dvortygirl
+　原典　https://commons.wikimedia.org/wiki/File:En-us-boy.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.097–0.402 秒　米語 boy から語頭の /b/ の閉鎖・破裂を除いた [ɔɪ]。
+
+16. /oʊ/　sound-ow.wav
+　原録音　En-us-owe.ogg
+　録音者　Dvortygirl
+　原典　https://commons.wikimedia.org/wiki/File:En-us-owe.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.091–0.433 秒　米語 owe の一音節 [oʊ] 全体。
+
+17. /p/　sound-p.wav
+　原録音　data/arctic_a0559_1592702386.wav
+　録音者　Kathleen (Voice Dataset / Rhasspy)
+　原典　https://github.com/rhasspy/dataset-voice-kathleen/blob/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_a0559_1592702386.wav
+　許諾　CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+　抜粋　0.052–0.155 秒　米語の「Peace」の語頭。破裂と気息までを抜粋。
+
+18. /b/　sound-b.wav
+　原録音　Voiced bilabial plosive.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　1.205–1.397 秒　両唇閉鎖中の声帯の振動と開放。続く母音の持続部を除去。
+
+19. /t/　sound-t.wav
+　原録音　data/arctic_b0042_1592700454.wav
+　録音者　Kathleen (Voice Dataset / Rhasspy)
+　原典　https://github.com/rhasspy/dataset-voice-kathleen/blob/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_b0042_1592700454.wav
+　許諾　CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+　抜粋　0.088–0.162 秒　米語の「Ten」の語頭。破裂と気息までを抜粋。
+
+20. /d/　sound-d.wav
+　原録音　data/arctic_a0086_1592746468.wav
+　録音者　Kathleen (Voice Dataset / Rhasspy)
+　原典　https://github.com/rhasspy/dataset-voice-kathleen/blob/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_a0086_1592746468.wav
+　許諾　CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+　抜粋　0.042–0.155 秒　米語の「Death」の語頭。閉鎖中の有声区間と破裂を抜粋。
+
+21. /k/　sound-k.wav
+　原録音　data/arctic_a0287_1592710495.wav
+　録音者　Kathleen (Voice Dataset / Rhasspy)
+　原典　https://github.com/rhasspy/dataset-voice-kathleen/blob/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_a0287_1592710495.wav
+　許諾　CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+　抜粋　0.029–0.092 秒　米語の「Keep」の語頭。破裂と気息までを抜粋。
+
+22. /ɡ/　sound-g.wav
+　原録音　data/arctic_a0006_1592748435.wav
+　録音者　Kathleen (Voice Dataset / Rhasspy)
+　原典　https://github.com/rhasspy/dataset-voice-kathleen/blob/c51cb971036a127359b43c621f26ca5081eab13e/data/arctic_a0006_1592748435.wav
+　許諾　CC0 1.0　https://creativecommons.org/publicdomain/zero/1.0/
+　抜粋　0.055–0.172 秒　米語の「God」の語頭。閉鎖中の有声区間と破裂を抜粋。
+
+23. /f/　sound-f.wav
+　原録音　Voiceless labiodental fricative.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiceless_labiodental_fricative.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.194–0.525 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+24. /v/　sound-v.wav
+　原録音　Voiced labiodental fricative.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiced_labiodental_fricative.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.267–0.470 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+25. /θ/　sound-th.wav
+　原録音　Voiceless dental fricative.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiceless_dental_fricative.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.033–0.289 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+26. /ð/　sound-dh.wav
+　原録音　Voiced dental fricative.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiced_dental_fricative.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.218–0.420 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+27. /s/　sound-s.wav
+　原録音　Voiceless alveolar sibilant.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_sibilant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.221–0.443 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+28. /z/　sound-z.wav
+　原録音　Voiced alveolar sibilant.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiced_alveolar_sibilant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.211–0.412 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+29. /ʃ/　sound-sh.wav
+　原録音　Voiceless palato-alveolar sibilant.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_sibilant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.170–0.443 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+30. /ʒ/　sound-zh.wav
+　原録音　Voiced palato-alveolar sibilant.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_sibilant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.297–0.578 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+31. /tʃ/　sound-ch.wav
+　原録音　Voiceless palato-alveolar affricate.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_affricate.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.200–0.337 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+32. /dʒ/　sound-jh.wav
+　原録音　Voiced palato-alveolar affricate.ogg
+　録音者　Octane
+　原典　https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_affricate.ogg
+　許諾　Public domain　https://creativecommons.org/publicdomain/mark/1.0/
+　抜粋　0.046–0.125 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+33. /l/　sound-l.wav
+　原録音　Alveolar lateral approximant.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Alveolar_lateral_approximant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.216–0.490 秒　歯茎側面接近音 [l] の区間。
+
+34. /r/　sound-r.wav
+　原録音　Postalveolar approximant.ogg
+　録音者　Peter Isotalo
+　原典　https://commons.wikimedia.org/wiki/File:Postalveolar_approximant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.236–0.503 秒　英語の /r/ で一般的な後部歯茎接近音 [ɹ̠] の部分。原録音の [a] は切除。
+
+35. /m/　sound-m.wav
+　原録音　Bilabial nasal.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.195–0.373 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+36. /n/　sound-n.wav
+　原録音　Alveolar nasal.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Alveolar_nasal.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.232–0.484 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+37. /ŋ/　sound-ng.wav
+　原録音　Velar nasal.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Velar_nasal.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.191–0.371 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+38. /h/　sound-h.wav
+　原録音　Voiceless glottal fricative.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiceless_glottal_fricative.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.202–0.465 秒　国際音声記号の実演から対象子音の区間を抜粋。
+
+39. /j/　sound-y.wav
+　原録音　Palatal approximant.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Palatal_approximant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.235–0.425 秒　硬口蓋接近音 [j] のわたりの区間。
+
+40. /w/　sound-w.wav
+　原録音　Voiced labio-velar approximant.ogg
+　録音者　Peter Isotalo (Karmosin)
+　原典　https://commons.wikimedia.org/wiki/File:Voiced_labio-velar_approximant.ogg
+　許諾　CC BY-SA 3.0　https://creativecommons.org/licenses/by-sa/3.0/
+　抜粋　0.006–0.217 秒　接近音 [w] が唇の狭めを解く部分を含む。後続母音の持続部を除去。
